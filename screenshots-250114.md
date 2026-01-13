@@ -1,4 +1,4 @@
-# screenshots: 250114
+# screenshots/250114
 
 - 목적: 작업 현황 UI 기록용
 - 일자: 1월 14일 오전 1시
